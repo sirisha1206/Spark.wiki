@@ -5,6 +5,10 @@
 ### Name:Vinay Santhosham
 ### Class ID:17
 
+Source Code:[code link](https://github.com/sirisha1206/Spark/tree/master/ICP/ICP3/Source)
+
+Video Link:[video](https://youtu.be/0rCpqb5m9fo)
+
 ## Objective:
 The objective of the inclass programming is to implement the matrix matrix multiplication and run the map reduce job in hadoop.
 
