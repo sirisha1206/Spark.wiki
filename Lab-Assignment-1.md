@@ -92,9 +92,9 @@ B E --> (A C D E) & (B C D) --> (C D)
 
 C D --> (A B D E) & (A B C E) --> (A B E)
 
-C E  (A B D E) & (B C D) --> (B D)
+C E --> (A B D E) & (B C D) --> (B D)
 
-D E  (A B C E) & (B C D) --> (B C)
+D E --> (A B C E) & (B C D) --> (B C)
 
 ### Map Reduce Diagram:
 
