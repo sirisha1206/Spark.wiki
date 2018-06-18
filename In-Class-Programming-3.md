@@ -36,6 +36,23 @@ View the output of the map reduce job:
 
 hdfs dfs -cat /matrixoutput/part-00000
 
+Algorithm:
+
+Map:
+for each element in A:
+
+generate key (row,k),col,value
+
+k:columns of n
+
+for each element in B:
+
+generate key(k,col),row,value
+
+k:rows of n
+
+Reduce:
+
 ### Input File:
 
 ![](https://github.com/sirisha1206/Spark/blob/master/ICP/ICP3/Documentation/input.PNG)
