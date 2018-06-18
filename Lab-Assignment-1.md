@@ -96,6 +96,10 @@ C E  (A B D E) & (B C D) --> (B D)
 
 D E  (A B C E) & (B C D) --> (B C)
 
+### Map Reduce Diagram:
+
+![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab1/Documentation/DiagramMapReduce.jpg)
+
 We have written the map reduce code in python.The following are the screenshots of code and output.
 
 ### InputFile:
