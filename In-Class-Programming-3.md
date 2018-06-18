@@ -31,3 +31,12 @@ View the output of the map reduce job:
 
 hdfs dfs -cat /matrixoutput/part-00000
 
+### Input File:
+
+### Mapper:
+
+### Reducer:
+
+### Output:
+ 
+
