@@ -148,5 +148,48 @@ View the output of the map reduce job:
 
 hdfs dfs -cat /lab1output/part-00000
 
+### Task 2: To implement a solution using NO SQL databases i.e, Cassandra and Hbase And comparing the solutions between them.
+Use Case Selected : Coursera
+
+i)	Cassandra
+
+Step 1: Creation of the table with columns course_id ( primary key ), course_desc, course_name, duration, enrollments, languages, level, rating in Cassandra.
+
+![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab1/Documentation/create.PNG) 
+
+Step 2: Data inserted into the created table in the Cassandra
+ 
+![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab1/Documentation/data.PNG)
+
+Step 3: Queries on the inserted data
+Query 1:  Fetching of data from the table whose course_id is 1,4,7,3
+ 
+![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab1/Documentation/q1.PNG)
+
+Query 2: Filtering of data based on rating column
+
+ ![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab1/Documentation/q2.PNG)
+
+Query 3: Fetching of specific columns based on level selected as beginner.
+
+ ![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab1/Documentation/q3.PNG)
+
+ii)	Hbase
+
+Step i : Creation of table in Hbase
+ 
+Step ii : Insertion of data into table created.
 
  
+
+Step iii: Viewing of the data from the table
+
+ 
+
+Step iv: Queries
+
+General Hbase shell commands
+
+Table Management Commands
+ 
+Data Manipulation Commands
