@@ -31,49 +31,49 @@ The file with this input should be passed as an input to the mapper.Each line of
 
 A -> B C D:                 
 
-A B   B C D
+(A B)  (B C D)
 
-A C   B C D
+(A C)   (B C D)
 
-A D   B C D
+(A D)  (B C D)
 
 B -> A C D E:
 
-A B   A C D E
+(A B) (A C D E)
 
-A C   A C D E
+(A C)  (A C D E)
 
-A D   A C D E
+(A D)  (A C D E)
 
-A E   A C D E
+(A E)  (A C D E)
 
 C -> A B D E:
 
-A C   A B D E
+(A C)   (A B D E)
 
-B C   A B D E
+(B C)  (A B D E)
 
-C D   A B D E
+(C D)  (A B D E)
 
-C E   A B D E
+(C E)  (A B D E)
 
 D -> A B C E:
 
-A D   A B C E
+(A D)   (A B C E)
 
-B D   A B C E
+(B D)  (A B C E)
 
-C D   A B C E
+(C D)   (A B C E)
 
-D E   A B C E
+(D E)  (A B C E)
 
 E -> B C D
 
-B E   B C D
+(B E )  (B C D)
 
-C E   B C D
+(C E)   (B C D)
 
-D E   B C D
+(D E)   (B C D)
 
 All this key value pairs will be input to the reducer.The reducer output be an intersection of value pairs with same keys.
 The output of the reducer will be:
