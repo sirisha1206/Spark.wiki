@@ -10,7 +10,8 @@ The objective of the inclass programming is to implement the matrix matrix multi
 
 We have written the map reduce jobs in python.
 
-Steps to be followed:
+### Steps to be followed:
+
 push the input text file to hdfs:
 
 hdfs dfs -copyFromLocal input.txt input.txt
@@ -33,10 +34,20 @@ hdfs dfs -cat /matrixoutput/part-00000
 
 ### Input File:
 
+![](https://github.com/sirisha1206/Spark/blob/master/ICP/ICP3/Documentation/input.PNG)
+
 ### Mapper:
+
+![](https://github.com/sirisha1206/Spark/blob/master/ICP/ICP3/Documentation/mapper.PNG)
 
 ### Reducer:
 
-### Output:
- 
+![](https://github.com/sirisha1206/Spark/blob/master/ICP/ICP3/Documentation/reducer1.PNG)
 
+### Output:
+
+![](https://github.com/sirisha1206/Spark/blob/master/ICP/ICP3/Documentation/output1.PNG)
+
+![](https://github.com/sirisha1206/Spark/blob/master/ICP/ICP3/Documentation/output2.PNG)
+
+![](https://github.com/sirisha1206/Spark/blob/master/ICP/ICP3/Documentation/output3.PNG)
