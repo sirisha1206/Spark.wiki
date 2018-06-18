@@ -5,6 +5,10 @@
 ### Name:Vinay Santhosham
 ### Class ID:17
 
+Github Link:[sourcecode](https://github.com/sirisha1206/Spark/tree/master/Lab/Lab1/Source)
+
+Youtube link:[video](https://youtu.be/tdKMUr5BY9Q)
+
 ## Objective:
 Task1: Implement MapReduce algorithm for finding Facebook common friends problem and run the MapReduce job on Apache Hadoop.
 
