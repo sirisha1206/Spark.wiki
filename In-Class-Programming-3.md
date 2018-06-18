@@ -53,6 +53,12 @@ k:rows of n
 
 Reduce:
 
+Sort the values of A and B.
+
+Multiply Aij * Bjk
+
+Sum of Aij * Bjk with change of j
+
 ### Input File:
 
 ![](https://github.com/sirisha1206/Spark/blob/master/ICP/ICP3/Documentation/input.PNG)
