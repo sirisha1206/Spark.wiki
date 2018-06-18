@@ -177,19 +177,27 @@ Query 3: Fetching of specific columns based on level selected as beginner.
 ii)	Hbase
 
 Step i : Creation of table in Hbase
+![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab1/Documentation/createhbase.png)
  
 Step ii : Insertion of data into table created.
 
- 
+ ![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab1/Documentation/insert.png)
 
 Step iii: Viewing of the data from the table
 
- 
+ ![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab1/Documentation/output2.png)
 
 Step iv: Queries
 
 General Hbase shell commands
 
+![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab1/Documentation/output3.png)
+
 Table Management Commands
+
+![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab1/Documentation/output3.png)
  
 Data Manipulation Commands
+
+![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab1/Documentation/output4.png)
+
