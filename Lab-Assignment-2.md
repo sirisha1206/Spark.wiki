@@ -87,3 +87,16 @@ Steps to be followed before loading the dataset:
 ### Query5:To get the list with publisher as Image Comics and not DC comics
 
 ![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab2/2_q5.PNG)
+
+### Query6:To get the list where alignment is bad
+
+![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab2/2_q6.PNG)
+
+### Query7:Sorting the id in descending order
+
+![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab2/2_q7.PNG)
+
+### Query8:To filter the Publisher in first 20 rows
+
+![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab2/2_q8.PNG)
+
