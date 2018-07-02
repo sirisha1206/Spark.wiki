@@ -74,16 +74,16 @@ Steps to be followed before loading the dataset:
 
 ### Query2:To get the details of super heroes with publisher name starting with im and ending with cs
 
-![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab2/2_q1.PNG)
+![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab2/2_q2.PNG)
 
 ### Query3:Proximity search implementation
 
-![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab2/2_q1.PNG)
+![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab2/2_q3.PNG)
 
 ### Query4:To get the list with weight range in between 150 to 300
 
-![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab2/2_q1.PNG)
+![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab2/2_q4.PNG)
 
 ### Query5:To get the list with publisher as Image Comics and not DC comics
 
-![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab2/2_q1.PNG)
+![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab2/2_q5.PNG)
