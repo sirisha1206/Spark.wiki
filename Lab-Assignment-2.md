@@ -5,6 +5,8 @@
 ### Name:Vinay Santhosham
 ### Class ID:17
 
+[Video Link](https://youtu.be/b8tOCqfIQWY)
+
 ## Objective:
 Task1:Perform Queries on the hive table with the given dataset
 
