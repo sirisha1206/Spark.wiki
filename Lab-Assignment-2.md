@@ -100,3 +100,10 @@ Steps to be followed before loading the dataset:
 
 ![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab2/2_q8.PNG)
 
+### Query9:List of super heroes with weight from 0-50 or 100-150
+
+![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab2/2_q9.PNG)
+
+### Query10:Boosting with ^
+
+![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab2/2_q10.PNG)
