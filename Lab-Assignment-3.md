@@ -25,6 +25,19 @@ c. Perform any 5 queries in Spark RDD’s and Spark Data Frames. Compare the res
 
 ## Task 1:
 
+CodeSnippet:
+![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab3/Documentation/1_c3.PNG)
+
+Mapper:
+
+![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab3/Documentation/1_c1.PNG)
+
+Reducer:
+
+![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab3/Documentation/1_c2.PNG)
+
+
+
 
 ## Task 2: 
 
@@ -47,10 +60,12 @@ b) Queries
      ![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab3/Documentation/2b_2c.PNG)
 
      Groupby And Orderby (Output)
+
     ![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab3/Documentation/2b_2o.PNG)
 
 
     3) Sub Query Implementation (Code)
+
 ![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab3/Documentation/2b_3c.PNG)
 
      
@@ -102,5 +117,37 @@ b) Queries
 ![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab3/Documentation/2b_10o.PNG)
 
 
+c) 5 Queries and comparing the result
+
+ 1) Not Operator
+![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab3/Documentation/2c_q1.PNG) 
+
+   Not Operator(Output)
+![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab3/Documentation/2c_q1o.PNG)
+
+2)Groupby and OrderBy (Code)
+![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab3/Documentation/2c_q2.PNG)
+
+ Groupby and OrderBy(Output)
+![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab3/Documentation/2c_q2o.PNG)
+
+3)SubQuery Implementation(Code)
+![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab3/Documentation/2c_q3.PNG)
+
+SubQuery Implementation(Output)
+![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab3/Documentation/2c_q3o.PNG)
+
+4)Pattern recognition(Code)
+![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab3/Documentation/2c_q4.PNG)
 
 
+Pattern recognition (Output)
+![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab3/Documentation/2c_q4o.PNG)
+
+
+5)Range Query(Code)
+![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab3/Documentation/2c_q5.PNG)
+
+Range Query(Output)
+
+![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab3/Documentation/2c_q5o.PNG)
