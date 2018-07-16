@@ -25,7 +25,12 @@ c. Perform any 5 queries in Spark RDD’s and Spark Data Frames. Compare the res
 
 ## Task 1:
 
+Algorithm:
+
+![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab1/Documentation/DiagramMapReduce.jpg)
+
 CodeSnippet:
+
 ![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab3/Documentation/1_c3.PNG)
 
 Mapper:
@@ -36,12 +41,19 @@ Reducer:
 
 ![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab3/Documentation/1_c2.PNG)
 
+Mapper Output:
 
+![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab3/Documentation/1_o1.PNG)
+
+Reducer Output:
+
+![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab3/Documentation/1_o2.PNG)
 
 
 ## Task 2: 
 
 a) Creation of Spark Data Frames ( Code Snippet)
+
 ![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab3/Documentation/2a_c.PNG)
 
 b) Queries
@@ -151,3 +163,7 @@ Pattern recognition (Output)
 Range Query(Output)
 
 ![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab3/Documentation/2c_q5o.PNG)
+
+[Video Link](https://youtu.be/UTJoRUJwFgY)
+
+[Source Code](https://github.com/sirisha1206/Spark/tree/master/Lab/Lab3/Source)
