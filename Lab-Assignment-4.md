@@ -61,7 +61,7 @@ We have trained the models on columns like age,area and induration diameter and 
 ### Observations:
 
 Among the different machine learning algorithms for immunotherapy dataset,we have got the best accuracy for decision tree algorithm of 0.69.
-Decision trees handle missing values as easily as any normal value of the variable.Decision trees run fast even with lots of observations and variables and trees can be used for supervised and unsupervised learning.
+Decision tree algorithm handle missing values as easily as any normal value of the variable.Decision tree algorithm run fast even with lots of observations and variables and trees can be used for supervised and unsupervised learning.
 
 
 ## Task 2: Word count of twitter data in Apache Spark
