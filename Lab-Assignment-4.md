@@ -5,6 +5,8 @@
 ### Name:Vinay Santhosham
 ### Class ID:17
 
+[Source Code Link:](https://github.com/sirisha1206/Spark/tree/master/Lab/Lab4/Source)
+
 
 ## Objective:
 The objective of this assignment is to compare the different machine algorithms like naive bayes,decision tree ,random forest algorithms and perform the word count on twitter data analysis in apache spark.
@@ -12,6 +14,8 @@ The objective of this assignment is to compare the different machine algorithms 
 ## Task 1: Comparison of different machine learning algorithms
 
 For implementing we used immunotherapy dataset.
+
+We have trained the models on columns like age,area and induration diameter and predicted the output.
 
 ### Naive Bayes Algorithm:
 
