@@ -17,11 +17,11 @@ For implementing we used immunotherapy dataset.
 
 ![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab4/Documentation/code_nb.PNG)
 
-Output for 80% Training and 20% testing data:
+### Output for 80% Training and 20% testing data:
 
 ![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab4/Documentation/nb_8_2.PNG)
 
-Output for 70% training data and 30% testing data:
+### Output for 70% training data and 30% testing data:
 
 ![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab4/Documentation/nb_7_3.PNG)
 
@@ -30,11 +30,11 @@ Output for 70% training data and 30% testing data:
 
 ![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab4/Documentation/code_dt.PNG)
 
-Output for 80% Training and 20% testing data:
+### Output for 80% Training and 20% testing data:
 
 ![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab4/Documentation/dt_8_2.PNG)
 
-Output for 70% training data and 30% testing data:
+### Output for 70% training data and 30% testing data:
 
 ![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab4/Documentation/dt_7_3.PNG)
 
@@ -42,16 +42,17 @@ Output for 70% training data and 30% testing data:
 
 ![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab4/Documentation/code_rf.PNG)
 
-Output for 80% Training and 20% testing data:
+### Output for 80% Training and 20% testing data:
 
 ![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab4/Documentation/rf_8_2.PNG)
 
-Output for 70% training data and 30% testing data:
+### Output for 70% training data and 30% testing data:
 
 ![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab4/Documentation/rf_7_3.PNG)
 
-Observations:
+### Observations:
 
+Among the different machine learning algorithms for immunotherapy dataset,we have got the dest accuracy for decision tree algorithm of 0.69.
 
 
 
