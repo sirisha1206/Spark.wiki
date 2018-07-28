@@ -65,27 +65,27 @@ Observations:
 
 4.Perform the map reduce steps for word count and save them into a data file.
 
-Generating keys and tokens in twitter:
+### Generating keys and tokens in twitter:
 
 ![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab4/Documentation/keys_tokens.PNG)
 
-Python code for collecting twitter data:
+### Python code for collecting twitter data:
 
 ![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab4/Documentation/tweets_clctn_code.PNG)
 
-Tweets collected:
+### Tweets collected:
 
 ![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab4/Documentation/tweets_data.PNG)
 
-Steps to be performed in spark shell:
+### Steps to be performed in spark shell:
 
 ![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab4/Documentation/wc_spark_steps.PNG)
 
-Commands to be performed for loading the dataset into the hdfs file system and getting the wordcount output directory:
+### Commands to be performed for loading the dataset into the hdfs file system and getting the wordcount output directory:
 
 ![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab4/Documentation/hdfs_steps.PNG)
 
-Word count output:
+### Word count output:
 
 ![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab4/Documentation/wc_spark_output.PNG)
 
