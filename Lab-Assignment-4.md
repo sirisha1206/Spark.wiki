@@ -17,6 +17,10 @@ For implementing we used immunotherapy dataset.
 
 We have trained the models on columns like age,area and induration diameter and predicted the output.
 
+### Dataset:
+
+![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab4/Documentation/dataset.PNG)
+
 ### Naive Bayes Algorithm:
 
 ![](https://github.com/sirisha1206/Spark/blob/master/Lab/Lab4/Documentation/code_nb.PNG)
