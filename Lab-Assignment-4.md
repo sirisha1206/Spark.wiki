@@ -6,7 +6,7 @@
 ### Class ID:17
 
 [Source Code Link:](https://github.com/sirisha1206/Spark/tree/master/Lab/Lab4/Source)
-
+[Video Link](https://youtu.be/weXBlBiMOWs)
 
 ## Objective:
 The objective of this assignment is to compare the different machine algorithms like naive bayes,decision tree ,random forest algorithms and perform the word count on twitter data analysis in apache spark.
