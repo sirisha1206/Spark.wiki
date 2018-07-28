@@ -52,8 +52,8 @@ For implementing we used immunotherapy dataset.
 
 ### Observations:
 
-Among the different machine learning algorithms for immunotherapy dataset,we have got the dest accuracy for decision tree algorithm of 0.69.
-
+Among the different machine learning algorithms for immunotherapy dataset,we have got the best accuracy for decision tree algorithm of 0.69.
+Decision trees handle missing values as easily as any normal value of the variable.Decision trees run fast even with lots of observations and variables and trees can be used for supervised and unsupervised learning.
 
 
 ## Task 2: Word count of twitter data in Apache Spark
